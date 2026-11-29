@@ -2,7 +2,7 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-11-28T11:02:45.951Z",
+  "updated": "2026-11-29T00:53:01.655Z",
   "clasificacion": [
     {
       "posicion": "1",
@@ -31,8 +31,8 @@
     {
       "posicion": "4",
       "equipo": "A.D. TORPEDO 66",
-      "puntos_por_partido": "1,8182",
-      "puntos": "20",
+      "puntos_por_partido": "1,7500",
+      "puntos": "21",
       "partidos_jugados": "4",
       "es_cds": false
     },
@@ -79,21 +79,13 @@
     {
       "posicion": "10",
       "equipo": "SP. CABANILLAS",
-      "puntos_por_partido": "1,3333",
-      "puntos": "16",
-      "partidos_jugados": "6",
+      "puntos_por_partido": "1,3077",
+      "puntos": "17",
+      "partidos_jugados": "7",
       "es_cds": false
     },
     {
       "posicion": "11",
-      "equipo": "C.D. CAZALEGAS - EBORA FORMACIÓN",
-      "puntos_por_partido": "1,2500",
-      "puntos": "15",
-      "partidos_jugados": "6",
-      "es_cds": false
-    },
-    {
-      "posicion": "12",
       "equipo": "C.D. MADRIDEJOS",
       "puntos_por_partido": "1,2500",
       "puntos": "15",
@@ -101,12 +93,20 @@
       "es_cds": false
     },
     {
-      "posicion": "13",
+      "posicion": "12",
       "equipo": "C.D. SIGÜENZA",
       "puntos_por_partido": "1,2500",
       "puntos": "15",
       "partidos_jugados": "5",
       "es_cds": true
+    },
+    {
+      "posicion": "13",
+      "equipo": "C.D. CAZALEGAS - EBORA FORMACIÓN",
+      "puntos_por_partido": "1,2308",
+      "puntos": "16",
+      "partidos_jugados": "6",
+      "es_cds": false
     },
     {
       "posicion": "14",
@@ -119,9 +119,9 @@
     {
       "posicion": "15",
       "equipo": "C.D. ESQUIVIAS",
-      "puntos_por_partido": "0,9167",
-      "puntos": "11",
-      "partidos_jugados": "6",
+      "puntos_por_partido": "0,9231",
+      "puntos": "12",
+      "partidos_jugados": "7",
       "es_cds": false
     },
     {
@@ -150,7 +150,7 @@
     }
   ],
   "posicion_cds": {
-    "posicion": "13",
+    "posicion": "12",
     "puntos_por_partido": "1,2500",
     "puntos": "15",
     "partidos_jugados": "5"
