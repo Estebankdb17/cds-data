@@ -2,12 +2,12 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-11-29T08:04:47.837Z",
+  "updated": "2026-11-30T04:56:04.241Z",
   "clasificacion": [
     {
       "posicion": "1",
       "equipo": "C.D. AZUQUECA SAD",
-      "puntos_por_partido": "2,8182",
+      "puntos_por_partido": "2,5833",
       "puntos": "31",
       "partidos_jugados": "7",
       "es_cds": false
@@ -15,21 +15,37 @@
     {
       "posicion": "2",
       "equipo": "ORGACEÑO C.F.",
-      "puntos_por_partido": "1,9167",
-      "puntos": "23",
-      "partidos_jugados": "6",
+      "puntos_por_partido": "2,0000",
+      "puntos": "26",
+      "partidos_jugados": "7",
       "es_cds": false
     },
     {
       "posicion": "3",
       "equipo": "C.D. SONSECA",
-      "puntos_por_partido": "1,9167",
-      "puntos": "23",
-      "partidos_jugados": "6",
+      "puntos_por_partido": "2,0000",
+      "puntos": "26",
+      "partidos_jugados": "7",
       "es_cds": false
     },
     {
       "posicion": "4",
+      "equipo": "C.D. YUNCOS",
+      "puntos_por_partido": "1,8462",
+      "puntos": "24",
+      "partidos_jugados": "7",
+      "es_cds": false
+    },
+    {
+      "posicion": "5",
+      "equipo": "MAGÁN C.F.",
+      "puntos_por_partido": "1,7692",
+      "puntos": "23",
+      "partidos_jugados": "7",
+      "es_cds": false
+    },
+    {
+      "posicion": "6",
       "equipo": "A.D. TORPEDO 66",
       "puntos_por_partido": "1,7500",
       "puntos": "21",
@@ -37,47 +53,39 @@
       "es_cds": false
     },
     {
-      "posicion": "5",
-      "equipo": "C.D. YUNCOS",
-      "puntos_por_partido": "1,7500",
-      "puntos": "21",
-      "partidos_jugados": "6",
-      "es_cds": false
-    },
-    {
-      "posicion": "6",
-      "equipo": "MAGÁN C.F.",
-      "puntos_por_partido": "1,6667",
-      "puntos": "20",
-      "partidos_jugados": "6",
-      "es_cds": false
-    },
-    {
       "posicion": "7",
+      "equipo": "C.D. TOLEDO SAD \"B\"",
+      "puntos_por_partido": "1,4615",
+      "puntos": "19",
+      "partidos_jugados": "7",
+      "es_cds": false
+    },
+    {
+      "posicion": "8",
       "equipo": "MORA C.F.",
-      "puntos_por_partido": "1,5833",
+      "puntos_por_partido": "1,4615",
       "puntos": "19",
       "partidos_jugados": "6",
       "es_cds": false
     },
     {
-      "posicion": "8",
+      "posicion": "9",
+      "equipo": "C.D. SIGÜENZA",
+      "puntos_por_partido": "1,3846",
+      "puntos": "18",
+      "partidos_jugados": "6",
+      "es_cds": true
+    },
+    {
+      "posicion": "10",
       "equipo": "C.D. QUINTANAR",
-      "puntos_por_partido": "1,4167",
+      "puntos_por_partido": "1,3077",
       "puntos": "17",
       "partidos_jugados": "6",
       "es_cds": false
     },
     {
-      "posicion": "9",
-      "equipo": "C.D. TOLEDO SAD \"B\"",
-      "puntos_por_partido": "1,3333",
-      "puntos": "16",
-      "partidos_jugados": "6",
-      "es_cds": false
-    },
-    {
-      "posicion": "10",
+      "posicion": "11",
       "equipo": "SP. CABANILLAS",
       "puntos_por_partido": "1,3077",
       "puntos": "17",
@@ -85,23 +93,7 @@
       "es_cds": false
     },
     {
-      "posicion": "11",
-      "equipo": "C.D. MADRIDEJOS",
-      "puntos_por_partido": "1,2500",
-      "puntos": "15",
-      "partidos_jugados": "6",
-      "es_cds": false
-    },
-    {
       "posicion": "12",
-      "equipo": "C.D. SIGÜENZA",
-      "puntos_por_partido": "1,2500",
-      "puntos": "15",
-      "partidos_jugados": "5",
-      "es_cds": true
-    },
-    {
-      "posicion": "13",
       "equipo": "C.D. CAZALEGAS - EBORA FORMACIÓN",
       "puntos_por_partido": "1,2308",
       "puntos": "16",
@@ -109,9 +101,17 @@
       "es_cds": false
     },
     {
+      "posicion": "13",
+      "equipo": "C.D. MADRIDEJOS",
+      "puntos_por_partido": "1,1538",
+      "puntos": "15",
+      "partidos_jugados": "6",
+      "es_cds": false
+    },
+    {
       "posicion": "14",
       "equipo": "C.F. ALOVERA",
-      "puntos_por_partido": "1,0833",
+      "puntos_por_partido": "1,0000",
       "puntos": "13",
       "partidos_jugados": "6",
       "es_cds": false
@@ -127,50 +127,43 @@
     {
       "posicion": "16",
       "equipo": "SANTA CRUZ UJAF C.F.",
-      "puntos_por_partido": "0,8333",
+      "puntos_por_partido": "0,7692",
       "puntos": "10",
       "partidos_jugados": "6",
       "es_cds": false
     },
     {
       "posicion": "17",
-      "equipo": "C.D. BARGAS",
-      "puntos_por_partido": "0,7500",
-      "puntos": "9",
+      "equipo": "C.D. PANTOJA",
+      "puntos_por_partido": "0,7692",
+      "puntos": "10",
       "partidos_jugados": "7",
       "es_cds": false
     },
     {
       "posicion": "18",
-      "equipo": "C.D. PANTOJA",
-      "puntos_por_partido": "0,5833",
-      "puntos": "7",
-      "partidos_jugados": "6",
+      "equipo": "C.D. BARGAS",
+      "puntos_por_partido": "0,6923",
+      "puntos": "9",
+      "partidos_jugados": "7",
       "es_cds": false
     }
   ],
   "posicion_cds": {
-    "posicion": "12",
-    "puntos_por_partido": "1,2500",
-    "puntos": "15",
-    "partidos_jugados": "5"
+    "posicion": "9",
+    "puntos_por_partido": "1,3846",
+    "puntos": "18",
+    "partidos_jugados": "6"
   },
   "proximo_partido": {
-    "jornada": "13",
-    "local": "C.D. SIGÜENZA",
-    "visitante": "C.D. MADRIDEJOS",
-    "fecha": "29-11-2026",
-    "hora": "17:00"
+    "jornada": "14",
+    "local": "A.D. TORPEDO 66",
+    "visitante": "C.D. SIGÜENZA",
+    "fecha": "05-12-2026",
+    "hora": "16:30"
   },
   "partido_suspendido": null,
   "proximos_partidos": [
-    {
-      "jornada": "14",
-      "local": "A.D. TORPEDO 66",
-      "visitante": "C.D. SIGÜENZA",
-      "fecha": "05-12-2026",
-      "hora": "16:30"
-    },
     {
       "jornada": "15",
       "local": "C.D. SIGÜENZA",
@@ -191,18 +184,34 @@
       "visitante": "MORA C.F.",
       "fecha": "10-01-2027",
       "hora": null
+    },
+    {
+      "jornada": "18",
+      "local": "C.D. SIGÜENZA",
+      "visitante": "C.F. ALOVERA",
+      "fecha": "17-01-2027",
+      "hora": null
     }
   ],
   "ultimo_resultado": {
-    "jornada": "12",
-    "local": "SANTA CRUZ UJAF C.F.",
-    "visitante": "C.D. SIGÜENZA",
-    "fecha": "22-11-2026",
-    "hora": "16:00",
-    "golesLocal": "5",
-    "golesVisitante": "1"
+    "jornada": "13",
+    "local": "C.D. SIGÜENZA",
+    "visitante": "C.D. MADRIDEJOS",
+    "fecha": "29-11-2026",
+    "hora": "17:00",
+    "golesLocal": "3",
+    "golesVisitante": "2"
   },
   "ultimos_resultados": [
+    {
+      "jornada": "12",
+      "local": "SANTA CRUZ UJAF C.F.",
+      "visitante": "C.D. SIGÜENZA",
+      "fecha": "22-11-2026",
+      "hora": "16:00",
+      "golesLocal": "5",
+      "golesVisitante": "1"
+    },
     {
       "jornada": "11",
       "local": "C.D. SIGÜENZA",
@@ -229,15 +238,6 @@
       "hora": "18:00",
       "golesLocal": "1",
       "golesVisitante": "0"
-    },
-    {
-      "jornada": "8",
-      "local": "C.D. SIGÜENZA",
-      "visitante": "C.D. TOLEDO SAD \"B\"",
-      "fecha": "25-10-2026",
-      "hora": "17:00",
-      "golesLocal": "0",
-      "golesVisitante": "1"
     }
   ]
 }
