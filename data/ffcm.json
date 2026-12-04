@@ -2,7 +2,7 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-12-04T15:29:22.178Z",
+  "updated": "2026-12-04T22:51:18.651Z",
   "clasificacion": [
     {
       "posicion": "1",
@@ -23,7 +23,7 @@
     {
       "posicion": "3",
       "equipo": "C.D. SONSECA",
-      "puntos_por_partido": "2,0000",
+      "puntos_por_partido": "1,8571",
       "puntos": "26",
       "partidos_jugados": "7",
       "es_cds": false
@@ -111,9 +111,9 @@
     {
       "posicion": "14",
       "equipo": "C.F. ALOVERA",
-      "puntos_por_partido": "1,0000",
-      "puntos": "13",
-      "partidos_jugados": "6",
+      "puntos_por_partido": "1,1429",
+      "puntos": "16",
+      "partidos_jugados": "7",
       "es_cds": false
     },
     {
