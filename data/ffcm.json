@@ -2,7 +2,7 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-12-06T11:05:11.014Z",
+  "updated": "2026-12-06T19:37:29.060Z",
   "clasificacion": [
     {
       "posicion": "1",
@@ -14,6 +14,14 @@
     },
     {
       "posicion": "2",
+      "equipo": "C.D. YUNCOS",
+      "puntos_por_partido": "1,9286",
+      "puntos": "27",
+      "partidos_jugados": "7",
+      "es_cds": false
+    },
+    {
+      "posicion": "3",
       "equipo": "ORGACEÑO C.F.",
       "puntos_por_partido": "1,8571",
       "puntos": "26",
@@ -21,7 +29,7 @@
       "es_cds": false
     },
     {
-      "posicion": "3",
+      "posicion": "4",
       "equipo": "C.D. SONSECA",
       "puntos_por_partido": "1,8571",
       "puntos": "26",
@@ -29,7 +37,7 @@
       "es_cds": false
     },
     {
-      "posicion": "4",
+      "posicion": "5",
       "equipo": "A.D. TORPEDO 66",
       "puntos_por_partido": "1,8462",
       "puntos": "24",
@@ -37,18 +45,10 @@
       "es_cds": false
     },
     {
-      "posicion": "5",
-      "equipo": "C.D. YUNCOS",
-      "puntos_por_partido": "1,8462",
-      "puntos": "24",
-      "partidos_jugados": "7",
-      "es_cds": false
-    },
-    {
       "posicion": "6",
       "equipo": "MAGÁN C.F.",
-      "puntos_por_partido": "1,7692",
-      "puntos": "23",
+      "puntos_por_partido": "1,7143",
+      "puntos": "24",
       "partidos_jugados": "7",
       "es_cds": false
     },
@@ -102,17 +102,17 @@
     },
     {
       "posicion": "13",
-      "equipo": "C.D. MADRIDEJOS",
-      "puntos_por_partido": "1,1538",
-      "puntos": "15",
-      "partidos_jugados": "6",
+      "equipo": "C.F. ALOVERA",
+      "puntos_por_partido": "1,1429",
+      "puntos": "16",
+      "partidos_jugados": "7",
       "es_cds": false
     },
     {
       "posicion": "14",
-      "equipo": "C.F. ALOVERA",
-      "puntos_por_partido": "1,1429",
-      "puntos": "16",
+      "equipo": "C.D. MADRIDEJOS",
+      "puntos_por_partido": "1,0714",
+      "puntos": "15",
       "partidos_jugados": "7",
       "es_cds": false
     },
@@ -135,9 +135,9 @@
     {
       "posicion": "17",
       "equipo": "SANTA CRUZ UJAF C.F.",
-      "puntos_por_partido": "0,7692",
-      "puntos": "10",
-      "partidos_jugados": "6",
+      "puntos_por_partido": "0,7857",
+      "puntos": "11",
+      "partidos_jugados": "7",
       "es_cds": false
     },
     {
