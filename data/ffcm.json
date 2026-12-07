@@ -2,7 +2,7 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-12-07T01:33:45.357Z",
+  "updated": "2026-12-07T10:41:00.456Z",
   "clasificacion": [
     {
       "posicion": "1",
@@ -160,7 +160,7 @@
     "local": "C.D. SIGÜENZA",
     "visitante": "C.D. BARGAS",
     "fecha": "13-12-2026",
-    "hora": null
+    "hora": "17:00"
   },
   "partido_suspendido": null,
   "proximos_partidos": [
