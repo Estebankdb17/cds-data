@@ -2,13 +2,13 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-12-08T11:27:03.000Z",
+  "updated": "2026-12-08T22:44:21.957Z",
   "clasificacion": [
     {
       "posicion": "1",
       "equipo": "C.D. AZUQUECA SAD",
-      "puntos_por_partido": "2,6154",
-      "puntos": "34",
+      "puntos_por_partido": "2,5000",
+      "puntos": "35",
       "partidos_jugados": "8",
       "es_cds": false
     },
@@ -39,9 +39,9 @@
     {
       "posicion": "5",
       "equipo": "A.D. TORPEDO 66",
-      "puntos_por_partido": "1,8462",
-      "puntos": "24",
-      "partidos_jugados": "5",
+      "puntos_por_partido": "1,7857",
+      "puntos": "25",
+      "partidos_jugados": "6",
       "es_cds": false
     },
     {
