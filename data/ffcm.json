@@ -2,7 +2,7 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-12-15T02:57:59.860Z",
+  "updated": "2026-12-15T22:33:44.120Z",
   "clasificacion": [
     {
       "posicion": "1",
@@ -159,8 +159,8 @@
     "jornada": "16",
     "local": "C.D. CAZALEGAS - EBORA FORMACIÓN",
     "visitante": "C.D. SIGÜENZA",
-    "fecha": "20-12-2026",
-    "hora": null
+    "fecha": "19-12-2026",
+    "hora": "20:00"
   },
   "partido_suspendido": null,
   "proximos_partidos": [
