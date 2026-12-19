@@ -2,7 +2,7 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-12-19T19:24:39.521Z",
+  "updated": "2026-12-19T22:38:18.491Z",
   "clasificacion": [
     {
       "posicion": "1",
@@ -79,17 +79,17 @@
     {
       "posicion": "10",
       "equipo": "C.D. CAZALEGAS - EBORA FORMACIÓN",
-      "puntos_por_partido": "1,3333",
-      "puntos": "20",
-      "partidos_jugados": "7",
+      "puntos_por_partido": "1,3125",
+      "puntos": "21",
+      "partidos_jugados": "8",
       "es_cds": false
     },
     {
       "posicion": "11",
       "equipo": "MORA C.F.",
-      "puntos_por_partido": "1,3333",
-      "puntos": "20",
-      "partidos_jugados": "7",
+      "puntos_por_partido": "1,3125",
+      "puntos": "21",
+      "partidos_jugados": "8",
       "es_cds": false
     },
     {
@@ -103,8 +103,8 @@
     {
       "posicion": "13",
       "equipo": "C.D. SIGÜENZA",
-      "puntos_por_partido": "1,2000",
-      "puntos": "18",
+      "puntos_por_partido": "1,1875",
+      "puntos": "19",
       "partidos_jugados": "7",
       "es_cds": true
     },
@@ -127,8 +127,8 @@
     {
       "posicion": "16",
       "equipo": "C.D. ESQUIVIAS",
-      "puntos_por_partido": "0,8667",
-      "puntos": "13",
+      "puntos_por_partido": "0,8750",
+      "puntos": "14",
       "partidos_jugados": "8",
       "es_cds": false
     },
@@ -151,26 +151,19 @@
   ],
   "posicion_cds": {
     "posicion": "13",
-    "puntos_por_partido": "1,2000",
-    "puntos": "18",
+    "puntos_por_partido": "1,1875",
+    "puntos": "19",
     "partidos_jugados": "7"
   },
   "proximo_partido": {
-    "jornada": "16",
-    "local": "C.D. CAZALEGAS - EBORA FORMACIÓN",
-    "visitante": "C.D. SIGÜENZA",
-    "fecha": "19-12-2026",
-    "hora": "19:00"
+    "jornada": "17",
+    "local": "C.D. SIGÜENZA",
+    "visitante": "MORA C.F.",
+    "fecha": "10-01-2027",
+    "hora": null
   },
   "partido_suspendido": null,
   "proximos_partidos": [
-    {
-      "jornada": "17",
-      "local": "C.D. SIGÜENZA",
-      "visitante": "MORA C.F.",
-      "fecha": "10-01-2027",
-      "hora": null
-    },
     {
       "jornada": "18",
       "local": "C.D. SIGÜENZA",
@@ -191,18 +184,34 @@
       "visitante": "ORGACEÑO C.F.",
       "fecha": "31-01-2027",
       "hora": null
+    },
+    {
+      "jornada": "21",
+      "local": "C.D. SONSECA",
+      "visitante": "C.D. SIGÜENZA",
+      "fecha": "14-02-2027",
+      "hora": null
     }
   ],
   "ultimo_resultado": {
-    "jornada": "15",
-    "local": "C.D. SIGÜENZA",
-    "visitante": "C.D. BARGAS",
-    "fecha": "13-12-2026",
-    "hora": "17:00",
+    "jornada": "16",
+    "local": "C.D. CAZALEGAS - EBORA FORMACIÓN",
+    "visitante": "C.D. SIGÜENZA",
+    "fecha": "19-12-2026",
+    "hora": "19:00",
     "golesLocal": "0",
-    "golesVisitante": "1"
+    "golesVisitante": "0"
   },
   "ultimos_resultados": [
+    {
+      "jornada": "15",
+      "local": "C.D. SIGÜENZA",
+      "visitante": "C.D. BARGAS",
+      "fecha": "13-12-2026",
+      "hora": "17:00",
+      "golesLocal": "0",
+      "golesVisitante": "1"
+    },
     {
       "jornada": "14",
       "local": "A.D. TORPEDO 66",
@@ -228,15 +237,6 @@
       "fecha": "22-11-2026",
       "hora": "16:00",
       "golesLocal": "5",
-      "golesVisitante": "1"
-    },
-    {
-      "jornada": "11",
-      "local": "C.D. SIGÜENZA",
-      "visitante": "C.D. QUINTANAR",
-      "fecha": "15-11-2026",
-      "hora": "17:00",
-      "golesLocal": "2",
       "golesVisitante": "1"
     }
   ]
