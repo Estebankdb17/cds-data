@@ -2,7 +2,7 @@
   "temporada": "2026/27",
   "competicion": "Primera Autonómica Preferente",
   "grupo": 2,
-  "updated": "2026-12-30T13:19:18.669Z",
+  "updated": "2026-12-30T20:28:42.594Z",
   "clasificacion": [
     {
       "posicion": "1",
@@ -159,8 +159,8 @@
     "jornada": "17",
     "local": "C.D. SIGÜENZA",
     "visitante": "MORA C.F.",
-    "fecha": "10-01-2027",
-    "hora": null
+    "fecha": "09-01-2027",
+    "hora": "18:00"
   },
   "partido_suspendido": null,
   "proximos_partidos": [
